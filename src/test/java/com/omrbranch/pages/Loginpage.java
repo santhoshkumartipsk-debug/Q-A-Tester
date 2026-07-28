@@ -42,9 +42,27 @@ public class Loginpage extends NewBaseclass {
 		
 		
 	}
+
+	private void enterEmail(String email) {
+		// TODO Auto-generated method stub
+		
+	}
+
+	private void enterPassword() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	private void clickLogin() {
+		// TODO Auto-generated method stub
+		
+	} 
 	
 	
-	
+	enterEmail(email);
+    enterPassword();
+    clickLogin();
+    System.out.println(email);
 	
 	
 	
